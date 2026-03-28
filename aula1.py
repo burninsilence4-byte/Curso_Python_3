@@ -1,2 +1,1 @@
-print('Hello, world!')
-print('Outra coisa')
+print(1 + 1)
